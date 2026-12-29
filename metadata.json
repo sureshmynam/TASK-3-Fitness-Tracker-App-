@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack Pro",
+  "description": "A personal fitness dashboard and activity tracker with goal completion rings, weekly trends, workout templates, and private local record storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
